@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use SALT in your research, please cite Kim et al. (2026)."
+title: SALT
+type: software
+authors:
+  - family-names: Kim
+    given-names: Kwangsung
+repository-code: "https://github.com/KwangsungKim138/SALT"
+license-url: "https://github.com/KwangsungKim138/SALT/blob/main/LICENSE.md"
+preferred-citation:
+  type: conference-paper
+  title: "SALT: Selective Allophone-Level Tokenization for Korean Text-to-Speech Synthesis"
+  authors:
+    - family-names: Kim
+      given-names: Kwangsung
+    - family-names: Adams
+      given-names: Cellik
+    - family-names: Jo
+      given-names: EunKyoung
+  collection-title: Interspeech 2026
+  year: 2026
+  start: 2895
+  end: 2899
+  doi: 10.21437/Interspeech.2026-2055
+  issn: "2958-1796"
